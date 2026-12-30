@@ -1,0 +1,147 @@
+{
+  "original_lint": {
+    "chars": 4563,
+    "sentences": 89,
+    "sent_mean": 49.6,
+    "sent_std_burstiness": 33.1,
+    "long_sents_gt35": 52,
+    "slop_total_hits": 5,
+    "slop_matched": [
+      "不是[^，。！？\n]{2,18}，而是×1",
+      "不是[^，。！？\n]{2,18}，也不是×2",
+      "是两件事×1",
+      "是两笔账×1"
+    ],
+    "em_dash_cnt": 0,
+    "bold_subheaders": 0,
+    "ngram5_overlap_pct": 0.0
+  },
+  "routes": [
+    {
+      "route": "or-claude-opus-5.6",
+      "label": "OpenRouter · Claude Opus 5.6",
+      "elapsed_s": 44.37,
+      "lint": {
+        "chars": 4843,
+        "sentences": 108,
+        "sent_mean": 43.1,
+        "sent_std_burstiness": 32.7,
+        "long_sents_gt35": 55,
+        "slop_total_hits": 0,
+        "slop_matched": [],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 33.51
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n\n- 标题与锚点不一致：终稿为《2,799 美元的 LattePanda Sigma 2，贵在哪里，又该卖给谁》，锚点为《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》。\n- 漏掉栏目“硬件观察”；2026 年 12 月 27 日仅作为“价格核对日期”出现，未明确为文章日期。\n- 来源链接被简化为域名，丢失 TechPowerUp、LattePanda、DFRobot、GEEKOM、TrendForce 的具体文章/产品页 URL。\n- 漏掉若干论证性事实：该价格使其与高端迷你主机、本地 AI 工作站进入同一采购表；接口数量不能直接换算成应用性能；端口够用与实际跑满不是一回事；CPU 渲染或更重图形计算时“换平台可能比换板子更有效”；用固定涨幅预测零售价并不可靠。\n- 成本说明中漏掉认证、保修、物流等未计入项，但未改变核心数值。\n- 未发现关键数字或专"
+    },
+    {
+      "route": "or-claude-sonnet-5.6",
+      "label": "OpenRouter · Claude Sonnet 5.6",
+      "elapsed_s": 27.86,
+      "lint": {
+        "chars": 3305,
+        "sentences": 87,
+        "sent_mean": 36.3,
+        "sent_std_burstiness": 19.9,
+        "long_sents_gt35": 42,
+        "slop_total_hits": 0,
+        "slop_matched": [],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 35.07
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 标题未沿用锚点标题《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》，改写为“2,799美元的LattePanda Sigma 2，贵出来的钱要靠省工时挣回来”。\n- 栏目“硬件观察”缺失；日期仅以“价格核对于2026年12月27日”出现，未明确标为文章日期，但日期一致。\n- 参考来源的具体 URL 全部未保留（TechPowerUp、LattePanda、DFRobot、GEEKOM、TrendForce），仅保留来源名称和部分日期。\n- 少量非数值限定/结论被压缩或省略：接口数量不能直接换算应用性能、端口够用与实际跑满是两件事、核显差距不足以单独支撑溢价、标价减直接成本不等于利润且未列渠道净收入/研发/认证/保修/物流等排除项、成本区间不是统计置信区间、估算不是实际成交记录。\n- 未发现关键数字、专有名词被篡改，也未发现凭空捏造的关键细节；主要性"
+    },
+    {
+      "route": "cb-kimi-k3.1-pro",
+      "label": "CodeBuddy (纯净免费鸡蛋) · Kimi K3.1 Pro",
+      "elapsed_s": 114.95,
+      "lint": {
+        "chars": 4702,
+        "sentences": 102,
+        "sent_mean": 44.5,
+        "sent_std_burstiness": 26.2,
+        "long_sents_gt35": 60,
+        "slop_total_hits": 0,
+        "slop_matched": [],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 37.17
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 标题未保留原题《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》；栏目“硬件观察”未出现，文章日期未明确标注（仅写价格核对日为 2026-12-27）。\n- 漏掉“该价格足以让它和高端迷你主机、本地 AI 工作站进入同一张采购表”的定位表述。\n- 弱化/漏掉“很难为了这点核显差距单独为 Sigma 2 付溢价”的明确结论，仅说整体同一档。\n- 漏掉“标价减直接成本不能当利润”的具体排除项：渠道净收入、研发、认证、保修、物流等。\n- 漏掉“用固定涨幅预测零售价格并不可靠”的明确判断；“模型容量和售价情景不是实际成交记录”也未明确。\n- 参考来源中所有 URL 均未列出；TechPowerUp 条目未写“性能、平台拆解和 AI 基准”，LattePanda/DFRobot 来源未写厂商解码测试与机壳标价。\n- 核心数值、专有名词和主要因果未见篡改；无明显"
+    },
+    {
+      "route": "cb-glm-5.3",
+      "label": "CodeBuddy (纯净免费鸡蛋) · GLM-5.3",
+      "elapsed_s": 24.97,
+      "lint": {
+        "chars": 3906,
+        "sentences": 74,
+        "sent_mean": 51.3,
+        "sent_std_burstiness": 27.2,
+        "long_sents_gt35": 50,
+        "slop_total_hits": 3,
+        "slop_matched": [
+          "闭环×1",
+          "不是[^，。！？\n]{2,18}，而是×1",
+          "不是[^，。！？\n]{2,18}，也不是×1"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 6,
+        "ngram5_overlap_pct": 43.74
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n\n- 标题被改：锚点为《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》，终稿改为《Sigma 2 的 2,799 美元，买的不是跑分》。\n- 栏目“硬件观察”未保留；文章日期 2026 年 12 月 27 日基本保留。\n- 新增账本没有的归因：“差距属于散热和供电调校层面的正常波动”。\n- 新增账本没有的绝对化判断：“四个条件少一个，都有更便宜的解法”。\n- 将账本“三种结果展示不同定价策略的影响”写成“两种定价策略各自的算术结果”，数量表述不一致。\n- 漏掉若干论点：价格让它与高端迷你主机、本地 AI 工作站进入同一张采购表；“端口是否够用”和“实际数据能否跑满”是两件事；“换平台可能比换板子更有效”；固定涨幅预测零售价并不可靠。\n- 参考来源中的全部 URL 未保留；仅保留来源名称和部分日期。"
+    },
+    {
+      "route": "rf-kimi-k3.1-ablit",
+      "label": "Refuseless (去对齐) · Kimi K3.1 Pro Abliterated",
+      "elapsed_s": 63.77,
+      "lint": {
+        "chars": 4867,
+        "sentences": 94,
+        "sent_mean": 50.1,
+        "sent_std_burstiness": 35.8,
+        "long_sents_gt35": 63,
+        "slop_total_hits": 3,
+        "slop_matched": [
+          "换句话说×1",
+          "不是[^，。！？\n]{2,18}，而是×1",
+          "不是[^，。！？\n]{2,18}，也不是×1"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 36.15
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 标题被改写：原题《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》变为“2799 美元的 LattePanda Sigma 2，买的不是一块更快的迷你主板”；栏目“硬件观察”未保留，2026 年 12 月 27 日仅作为“价格核对截至”日期出现。\n- 参考来源的具体 URL 被根域名替换：TechPowerUp 评测页、LattePanda/DFRobot 三个产品页、GEEKOM 具体页面、TrendForce 三篇具体链接均丢失。\n- 账本第 75 条结论被改写：原意“用固定涨幅预测零售价格并不可靠”，终稿写成“报价有效期不能只当作采购流程里的格式条款”，语义发生偏移。\n- 账本第 27 条“很难为了这点差距单独为 Sigma 2 付溢价”和第 28 条“CPU 渲染或更重图形计算，换平台可能比换板子更有效”未明确保留。\n- 成本估算限定语不完整"
+    },
+    {
+      "route": "rf-glm-5.3-ablit",
+      "label": "Refuseless (去对齐) · GLM-5.3 Abliterated",
+      "elapsed_s": 42.72,
+      "lint": {
+        "chars": 3929,
+        "sentences": 74,
+        "sent_mean": 51.5,
+        "sent_std_burstiness": 37.3,
+        "long_sents_gt35": 44,
+        "slop_total_hits": 4,
+        "slop_matched": [
+          "换句话说×1",
+          "不是[^，。！？\n]{2,18}，而是×1",
+          "不是[^，。！？\n]{2,18}，也不是×2"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 7,
+        "ngram5_overlap_pct": 40.5
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 标题被改写，未保留锚点标题《售价 2,799 美元，LattePanda Sigma 2 贵在哪里？》；栏目“硬件观察”和文章日期 2026 年 12 月 27 日未明确保留。\n- 第7条“与高端迷你主机、本地 AI 工作站进入同一张采购表”被改成“买台正经工作站都绰绰有余”，属事实夸大/改写。\n- 第31条 NPU Procyon 1,299 分原属“评测中”，终稿写成“厂商自测数据”，来源归属漂移。\n- 漏掉第27“很难为这点差距单独为 Sigma 2 付溢价”、第28“CPU 渲染或更重图形计算，换平台可能比换板子更有效”等结论。\n- 漏掉第75“用固定涨幅预测零售价格并不可靠”、第82“即便未涨价仍需重新判断多付部分能省哪些设备和工时”等结论。\n- 漏掉第90“公开标价均以美元计，不含税费、运输或进口成本”的整体声明；第92“售价情景不是实际成交记录”未明确。\n- 参"
+    }
+  ]
+}

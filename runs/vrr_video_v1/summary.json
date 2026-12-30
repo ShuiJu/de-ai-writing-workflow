@@ -1,0 +1,26 @@
+{
+  "thesis": "当性能不是瓶颈时，在 VRR 显示器上把平均帧率设得越接近最大刷新率并不越好：因为帧时间存在长短帧波动与限帧器的补偿性短帧，帧率上限贴近最大刷新率会让大量短帧跌穿刷新周期上限；适当留出余量、选对限帧方式，几乎不牺牲延迟就能大幅压低短帧越界，而只有在性能本身成为瓶颈时这个问题才不会出现。",
+  "format": "video_script",
+  "structure": "linear",
+  "draft_elapsed_s": 62.83,
+  "lint": {
+    "chars": 3102,
+    "sentences": 59,
+    "sent_mean": 51.0,
+    "sent_std_burstiness": 27.5,
+    "long_sents_gt35": 43,
+    "slop_total_hits": 0,
+    "slop_matched": [],
+    "em_dash_cnt": 0,
+    "bold_subheaders": 1,
+    "ngram5_overlap_pct": 23.0,
+    "announcer_openers_cnt": 1,
+    "announcer_openers": [
+      "限帧器的补偿行为还会放大这种成对出现的长短帧。"
+    ],
+    "extra_filler_cnt": 0,
+    "extra_fillers": []
+  },
+  "fact_verdict": "WARN",
+  "audit": "WARN\n- GPU 瓶颈段将“203,538 个有效显示间隔里只出现 1 次越界”与“占比 0.004%”并列，口径不够清楚：0.004% 对应的是 Async 270 档自身的显示短间隔占比，而不是以 203,538 为总分母；若按 1/203,538 计算约为 0.00049%。这属于表述口径问题，未见档位张冠李戴或跨轮次混用。\n- 其余引用的实测数值、单位、档位对应关系及轮次边界均与核心证据包一致。"
+}

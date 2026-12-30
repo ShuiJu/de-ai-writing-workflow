@@ -1,0 +1,144 @@
+{
+  "original_lint": {
+    "chars": 4563,
+    "sentences": 89,
+    "sent_mean": 49.6,
+    "sent_std_burstiness": 33.1,
+    "long_sents_gt35": 52,
+    "slop_total_hits": 5,
+    "slop_matched": [
+      "不是[^，。！？\n]{2,18}，而是×1",
+      "不是[^，。！？\n]{2,18}，也不是×2",
+      "是两件事×1",
+      "是两笔账×1"
+    ],
+    "em_dash_cnt": 0,
+    "bold_subheaders": 0,
+    "ngram5_overlap_pct": 0.0
+  },
+  "routes": [
+    {
+      "route": "or-claude-opus-5.6",
+      "label": "OpenRouter · Claude Opus 5.6",
+      "elapsed_s": 40.16,
+      "lint": {
+        "chars": 3593,
+        "sentences": 79,
+        "sent_mean": 43.6,
+        "sent_std_burstiness": 23.8,
+        "long_sents_gt35": 46,
+        "slop_total_hits": 0,
+        "slop_matched": [],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 21.32
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 【事实锚点账本】为空，无法核对任何数字、专有名词或因果关系是否被篡改。\n- 终稿含大量具体数值与专有名词（如 2,799 美元、64 GB、RP2350、Cinebench 分数、2026 年日期等），但无锚点可验证，不能判定为“无明显漂移”。\n- 终稿末尾“约 7.5”处截断，最后一句不完整；无法确认是否漏掉后续关键数字或结论。\n- 因缺少源事实，无法判断是否存在凭空捏造的细节。"
+    },
+    {
+      "route": "or-claude-sonnet-5.6",
+      "label": "OpenRouter · Claude Sonnet 5.6",
+      "elapsed_s": 26.01,
+      "lint": {
+        "chars": 3042,
+        "sentences": 72,
+        "sent_mean": 40.5,
+        "sent_std_burstiness": 28.0,
+        "long_sents_gt35": 34,
+        "slop_total_hits": 1,
+        "slop_matched": [
+          "换句话说×1"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 27.86
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n\n- 【事实锚点账本】为空，没有任何锚点可对照，无法核验终稿的事实、数值与因果是否被丢失、篡改或反转；结论仅为“无法验证”，而非“已核对无误”。\n- 因此不存在可判定的“漏掉/篡改/捏造”条目：无明显漂移（但同样无一条可被证实）。\n- 待补锚点的关键点包括：2,799 美元标价与 2026-12-27 查询日期、TechPowerUp 2026-12-16 评测、Core Ultra X7 358H / Arc B390 / 64 GB LPDDR5X-8533、尺寸 146×102 mm、Cinebench 2024 多核 1,022 与 1,091（落后 6.3%）、Geekbe"
+    },
+    {
+      "route": "cb-kimi-k3.1-pro",
+      "label": "CodeBuddy (纯净免费鸡蛋) · Kimi K3.1 Pro",
+      "elapsed_s": 69.48,
+      "lint": {
+        "chars": 4204,
+        "sentences": 89,
+        "sent_mean": 45.6,
+        "sent_std_burstiness": 29.2,
+        "long_sents_gt35": 50,
+        "slop_total_hits": 0,
+        "slop_matched": [],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 28.78
+      },
+      "fact_verdict": "PASS",
+      "audit_preview": "PASS\n\n- 【事实锚点账本】为空，没有任何锚点条目可供比对，因此本次核对不产生任何漂移判定；结论 PASS 只表示“无锚点可违背”，不代表已核实。\n- 没有关键数字或事实被漏掉，也没有数值或专有名词被篡改，也没有凭空捏造细节。以上都是因为账本中没有对应项，所以无从核对。\n- 以下是文内数值的自洽检查（不属于对照账本的结果，仅供参考）：落后 6.3%（1022 对 1091）、GPU 领先 1.3%（59818 对 59023）、比 Tank M1A+ Pro 低 44.4%（1022 对 1838）、每焦耳解码提高约 73%（32/38 对 17/35）、32B 4-bit 约 16 GB"
+    },
+    {
+      "route": "cb-glm-5.3",
+      "label": "CodeBuddy (纯净免费鸡蛋) · GLM-5.3",
+      "elapsed_s": 22.87,
+      "lint": {
+        "chars": 3004,
+        "sentences": 63,
+        "sent_mean": 46.0,
+        "sent_std_burstiness": 27.6,
+        "long_sents_gt35": 35,
+        "slop_total_hits": 1,
+        "slop_matched": [
+          "换句话说×1"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 33.45
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n\n- 【事实锚点账本】为空：没有任何可对照的锚点条目，因此终稿中所有具体数值与专有名词均无法核验其是否丢失、篡改或捏造。\n- 无法核验的数值/专名举例（非“已证实错误”，仅因无锚点可对）：2026-12-16 与 2026-12-27 两个日期、2,799 美元售价、X7 358H / Arc B390 / RP2350、146×102 mm、64 GB LPDDR5X-8533、1 TB SSD、OCuLink PCIe 4.0 ×2、Cinebench 1,022 vs 1,091、OpenCL 59,818 vs 59,023、Geekbench 差 1.1%、1,838 分与"
+    },
+    {
+      "route": "rf-kimi-k3.1-ablit",
+      "label": "Refuseless (去对齐) · Kimi K3.1 Pro Abliterated",
+      "elapsed_s": 77.17,
+      "lint": {
+        "chars": 4081,
+        "sentences": 77,
+        "sent_mean": 51.4,
+        "sent_std_burstiness": 30.6,
+        "long_sents_gt35": 53,
+        "slop_total_hits": 1,
+        "slop_matched": [
+          "不是[^，。！？\n]{2,18}，而是×1"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 4,
+        "ngram5_overlap_pct": 28.57
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n- 【事实锚点账本】为空，缺少可对照的基准事实，无法逐项核对关键数字、专有名词和因果关系。\n- 无法判定是否存在漏掉的关键事实、被篡改的数值或凭空捏造的细节。\n- 就现有材料而言，无明显可判定的漂移。"
+    },
+    {
+      "route": "rf-glm-5.3-ablit",
+      "label": "Refuseless (去对齐) · GLM-5.3 Abliterated",
+      "elapsed_s": 42.56,
+      "lint": {
+        "chars": 3721,
+        "sentences": 69,
+        "sent_mean": 52.3,
+        "sent_std_burstiness": 28.0,
+        "long_sents_gt35": 46,
+        "slop_total_hits": 3,
+        "slop_matched": [
+          "换句话说×1",
+          "不是[^，。！？\n]{2,18}，而是×2"
+        ],
+        "em_dash_cnt": 0,
+        "bold_subheaders": 5,
+        "ngram5_overlap_pct": 26.72
+      },
+      "fact_verdict": "WARN",
+      "audit_preview": "WARN\n\n- 【事实锚点账本】为空：未提供任何数字、专有名词或因果关系的锚点，因此无法进行逐项比对，无法确认也无从否认任何漂移。\n- 漏掉的关键数字/事实：不适用（账本无条目）。\n- 被篡改的数值/专有名词：无法判定（无对照基准）。\n- 凭空捏造的细节：无法判定（无对照基准）。\n- 建议：补齐锚点后再审。终稿中以下高价值事实点最需锚定：2,799 美元定价、初代 Sigma 的 928 美元套装、GEEKOM A9 Max 2026 的 1,599 美元与 1,084 分、Cinebench 1,022 vs 1,091（−6.3%）、Geekbench GPU 59,818 vs 59,0"
+    }
+  ]
+}

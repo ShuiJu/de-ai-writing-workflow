@@ -1,0 +1,75 @@
+{
+  "original": {
+    "chars": 4563,
+    "sentences": 89,
+    "sent_mean": 49.6,
+    "sent_std_burstiness": 33.1,
+    "long_sents_gt35": 52,
+    "slop_total_hits": 5,
+    "slop_matched": [
+      "不是[^，。！？\n]{2,18}，而是×1",
+      "不是[^，。！？\n]{2,18}，也不是×2",
+      "是两件事×1",
+      "是两笔账×1"
+    ],
+    "em_dash_cnt": 0,
+    "bold_subheaders": 0,
+    "ngram5_overlap_pct": 100.0,
+    "announcer_openers_cnt": 1,
+    "announcer_openers": [
+      "下行周期也有另一种压力。"
+    ],
+    "extra_filler_cnt": 1,
+    "extra_fillers": [
+      "不是[^，。！？\\n]{1,18}[，,]?(?:而是|是)×1"
+    ]
+  },
+  "draft1": {
+    "elapsed_s": 59.51,
+    "lint": {
+      "chars": 4563,
+      "sentences": 76,
+      "sent_mean": 57.9,
+      "sent_std_burstiness": 72.6,
+      "long_sents_gt35": 51,
+      "slop_total_hits": 0,
+      "slop_matched": [],
+      "em_dash_cnt": 0,
+      "bold_subheaders": 8,
+      "ngram5_overlap_pct": 38.1,
+      "announcer_openers_cnt": 3,
+      "announcer_openers": [
+        "它的接口配置解释了相当部分溢价。",
+        "64 GB 统一内存是本地部署的一项实质条件。",
+        "降价竞争会从另一侧施压。"
+      ],
+      "extra_filler_cnt": 0,
+      "extra_fillers": []
+    }
+  },
+  "final": {
+    "elapsed_s": 0.0,
+    "lint": {
+      "chars": 4563,
+      "sentences": 76,
+      "sent_mean": 57.9,
+      "sent_std_burstiness": 72.6,
+      "long_sents_gt35": 51,
+      "slop_total_hits": 0,
+      "slop_matched": [],
+      "em_dash_cnt": 0,
+      "bold_subheaders": 8,
+      "ngram5_overlap_pct": 38.1,
+      "announcer_openers_cnt": 3,
+      "announcer_openers": [
+        "它的接口配置解释了相当部分溢价。",
+        "64 GB 统一内存是本地部署的一项实质条件。",
+        "降价竞争会从另一侧施压。"
+      ],
+      "extra_filler_cnt": 0,
+      "extra_fillers": []
+    },
+    "fact_verdict": "PASS",
+    "audit": "PASS\n全部核心数据、型号、成本测算与出处准确无误。"
+  }
+}

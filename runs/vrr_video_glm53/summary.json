@@ -1,0 +1,30 @@
+{
+  "thesis": "当性能不是瓶颈时，在 VRR 显示器上把平均帧率设得越接近最大刷新率并不越好：因为帧时间存在长短帧波动与限帧器的补偿性短帧，帧率上限贴近最大刷新率会让大量短帧跌穿刷新周期上限；适当留出余量、选对限帧方式，几乎不牺牲延迟就能大幅压低短帧越界，而只有在性能本身成为瓶颈时这个问题才不会出现。",
+  "format": "video_script",
+  "structure": "linear",
+  "helper_model": "deepseek-v4.1-flash",
+  "writer_model": "glm-5.3",
+  "writer_effort": "low",
+  "draft_elapsed_s": 38.41,
+  "lint": {
+    "chars": 3500,
+    "sentences": 63,
+    "sent_mean": 54.0,
+    "sent_std_burstiness": 29.1,
+    "long_sents_gt35": 47,
+    "slop_total_hits": 0,
+    "slop_matched": [],
+    "em_dash_cnt": 1,
+    "bold_subheaders": 1,
+    "ngram5_overlap_pct": 10.28,
+    "announcer_openers_cnt": 2,
+    "announcer_openers": [
+      "NVIDIA 的限帧器抖动更偏提交端。",
+      "最后说清这套结论的边界。"
+    ],
+    "extra_filler_cnt": 0,
+    "extra_fillers": []
+  },
+  "fact_verdict": "WARN",
+  "audit": "WARN\n\n1. 分阶段补偿性短帧一段，“RTSS 各阶段也有大量长后跟短，但整体幅度小得多”表述不清：核心数据是 RTSS 在 sim 88.6%–99.0%、submit 78.0%–100%、display 43.0%–47.7%均大量出现“长后跟短”，不能说其出现比例“小得多”；能说的是 RTSS Async 的提交长帧占比、显示抖动/短缺幅度更小。属轻微口径混写。\n\n2. 瓶颈段前文已给出“203,538 个有效显示间隔中仅 1 个低于 1.852 ms，出现在 Async 270，占 0.004%”，后文又说“短帧越界根本不出现”，绝对化；应为“几乎不出现/仅 1 个”。\n\n3. 操作建议“Front Edge 或 RTSS Async 的组合能把短间隔压到接近零”口径不清：RTSS Async 单开在第 1 轮 430/400 档仍为 8.08%/1.57%，并非接近零；接近零对应的是 Front Edge 400 档 0.160%，或两个限帧器同开且 RTSS 更严时的 short 0。这里把不同条件的结果并在一句里，易误读。\n\n4. “NVIDIA 的 PC 延迟比 RTSS Front 低大约 1.5 到 2.5 ms”范围偏粗：核心相近 444.8–498 FPS 时对 RTSS Front 约低 1.17–1.47 ms，240 档时约低 2.59 ms；核心总结确为“低约 1.5–2.5 ms”，但初稿限定为“比 RTSS Front”后边界不够严谨。\n\n5. “430 到 400 这一档……收益最陡”属结论性表述，表中 470→430 的短间隔降幅（22.52%→8.08%）大于 430→400（8.08%→1.57%）；作为“留余量取 430–400”的操作建议可以，但“收益最陡”不是实测数字直接支持的唯一结论。未发现数字硬错、档位张冠李戴或跨轮变量硬混用。"
+}
